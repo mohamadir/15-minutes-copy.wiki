@@ -7,10 +7,10 @@
 
 Mean Stack:
 
-*MongoDB
-*ExpressJS
-*AngularJS
-*NodeJS
++ MongoDB
++ ExpressJS
++ AngularJS
++ NodeJS
 
 ####Deployment
-[15-Minutes](https://github.com/)
+[15-Minutes](https://github.com/15-Minutes)
