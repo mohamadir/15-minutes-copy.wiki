@@ -1,10 +1,5 @@
 #היסטורית שינויים
 
-|               | Title         | Story | גרסה |
+|        מתכנתים       | תיאור השינוי| תאריך| גרסה |
 | ------------- |:-------------:| -----:|:----:|
-| Mohamd ibrahem
-Osed jabber
-Hosen jabber
-Abdalhadi Abdallah
-Mayas mansour
-             | גרסת אב טיפוס   | 18.3.16 |אב טיפוס 0.1|
+| Abdalhadi Abdallah, Mohamd ibrahem, Osed jabber, Hosen jabber, Mayas mansour| גרסת אב טיפוס   | 18.3.16 |אב טיפוס 0.1|
