@@ -1,5 +1,5 @@
-+ [Home]()
-+ [Team]()
++ [Home](https://github.com/mohamadir/15-minutes/wiki)
++ [Team](https://github.com/mohamadir/15-minutes/wiki/Team)
 + Manuals
     - [User Manual]()
     - [Developers Manual]()
