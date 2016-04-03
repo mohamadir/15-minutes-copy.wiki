@@ -1,5 +1,5 @@
 * [Home]()
 * [Team]()
 * Manuals
-⋅⋅* [Team](User Manual)
-⋅⋅* [Team](Developers Manual)
+⋅⋅- [Team](User Manual)
+⋅⋅- [Team](Developers Manual)
